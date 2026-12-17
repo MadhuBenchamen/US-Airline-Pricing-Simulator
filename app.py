@@ -1075,7 +1075,7 @@ with tab4:
 
         st.markdown(
             r"""
-            **Honest Limitations:** Because the model uses public route-level averages (not seat class, bag fees, or airport gate limits), it tends to underestimate fares on **luxury winter ski markets** (like *Eagle, CO – Miami*) and **hub-to-hub fortress routes** (like *Atlanta – Salt Lake City* on Delta).
+            **Limitations:** Because the model uses public route-level averages (not seat class, bag fees, or airport gate limits), it tends to underestimate fares on **luxury winter ski markets** (like *Eagle, CO – Miami*) and **hub-to-hub fortress routes** (like *Atlanta – Salt Lake City* on Delta).
             """
         )
 
