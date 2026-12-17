@@ -49,7 +49,7 @@ QUARTER_LABELS = {
     1: "Q1: Winter (Jan–Mar)",
     2: "Q2: Spring (Apr–Jun)",
     3: "Q3: Summer (Jul–Sep)",
-    4: "Q4: Holiday (Oct–Dec)",
+    4: "Q4: Fall (Oct–Dec)",
 }
 QUARTER_DAYS = {1: 90, 2: 91, 3: 92, 4: 92}
 
