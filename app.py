@@ -999,7 +999,7 @@ with tab3:
             low_band = max(50.0, pred_fare - mae_val)
             high_band = pred_fare + mae_val
             st.info(
-                f"**Plain-English Summary:** Based on 17,004 real U.S. DOT route records, a **{in_miles:,}-mile** "
+                f"**Summary:** Based on 17,004 real U.S. DOT route records, a **{in_miles:,}-mile** "
                 f"{in_tier.replace('Ultra-Low-Cost', 'Budget')} route with **{in_pax:,} daily flyers** typically supports "
                 f"an average one-way fare around **\\${pred_fare:,.0f}** (realistic range: **\\${low_band:,.0f} – \\${high_band:,.0f}**)."
             )
